@@ -5,7 +5,7 @@
 //   SHOW_DIESEL - 是否显示柴油，"true"/"false"，默认 "true"
 
 export default async function (ctx) {
-  const city = (ctx.env.城市 || "保定").trim();
+  const city = (ctx.env.保定 || "保定").trim();
   const SHOW_DIESEL = (ctx.env.SHOW_DIESEL || "true").trim() !== "false";
 
   const now = new Date();
